@@ -63,11 +63,11 @@ roughly be, the ascending order, in a visualization.
 <p>
  <i> api/ typescript files contain the react functions which correspond to your api calls, </i>
  <br>
- [[ |alt=]]
+ [[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/api_usersts.png|alt=api/user.ts]]
  <br>
  <i> as well as the file types.ts which corresponds to the values to be used from the /models files.</i>
- [[ |alt=]]
-<p>
+ [[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/typests.png |alt=api/types.ts]]
+</p>
 </details>
 
 <details>
@@ -82,10 +82,16 @@ roughly be, the ascending order, in a visualization.
 
 <details>
 <summary><b>providers/</b></summary>
-<p><i>providers/ files are more varied but serve a similar function to components, Toast provides the pop up u.i functionality.</i></p>
+<p><i>providers/ files are more varied, but have a similar function as components/ files. <br>
+   Toast provides the pop up u.i functionality.</i></p>
 </details>
 
 <br>
 
 ### CORE COMPETENCIES 
+
+
+* [REACT](https://golangdocs.com/)
+* [JAVASCRIPT](https://www.sqltutorial.org/)
+* [AXIOS](https://gorm.io/)
 
