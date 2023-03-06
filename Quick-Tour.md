@@ -7,10 +7,11 @@ roughly be, the ascending order, in a visualization.
 
 
 ##  **BACKEND**
-<details>
-<summary><b>## clothing-loop/server/internal/</b></summary>
+### clothing-loop/server/internal/</b></summary>
 <br>
+
 <details>
+
 <summary><b>models/<b></summary>
 
 <p>
@@ -43,13 +44,20 @@ roughly be, the ascending order, in a visualization.
  </p>
 </details>
 
-</details>
+<br>
 
 ### CORE COMPETENCIES
 
+* [GoLang](https://golangdocs.com/)
+* [SQL](https://www.sqltutorial.org/)
+* [GORM](https://gorm.io/)
+* [gin-gonic](https://gin-gonic.com/docs/)
+* [JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
+
 ## **FRONTEND**
-<details>
-<summary><b>clothing-loop/frontend/src/</b></summary>
+
+###<b>clothing-loop/frontend/src/</b>
+
 <br>
 <details>
 <summary><b>api/</b></summary>
@@ -67,4 +75,4 @@ roughly be, the ascending order, in a visualization.
 <summary><b>providers/</b></summary>
 </details>
 
-</details>
+### CORE COMPETENCIES 
