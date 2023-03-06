@@ -7,8 +7,7 @@ roughly be, the ascending order, in a visualization.
 
 
 ##  **BACKEND**
-### clothing-loop/server/internal/</b></summary>
-<br>
+###  **clothing-loop/server/internal/**
 
 <details>
 
@@ -54,25 +53,39 @@ roughly be, the ascending order, in a visualization.
 * [gin-gonic](https://gin-gonic.com/docs/)
 * [JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
 
+
 ## **FRONTEND**
 
-###<b>clothing-loop/frontend/src/</b>
+### **clothing-loop/frontend/src/**
 
-<br>
 <details>
 <summary><b>api/</b></summary>
+<p>
+ <i> api/ typescript files contain the react functions which correspond to your api calls, </i>
+ <br>
+ [[ |alt=]]
+ <br>
+ <i> as well as the file types.ts which corresponds to the values to be used from the /models files.</i>
+ [[ |alt=]]
+<p>
 </details>
 
 <details>
 <summary><b>components/</b></summary>
+ <p><i>components/ files are react components which act as reusable elements, to be added to webpages.</i></p>
 </details>
 
 <details>
 <summary><b>pages/</b></summary>
+<p><i>The webpages themselves.</i><p>
 </details>
 
 <details>
 <summary><b>providers/</b></summary>
+<p><i>providers/ files are more varied but serve a similar function to components, Toast provides the pop up u.i functionality.</i></p>
 </details>
 
+<br>
+
 ### CORE COMPETENCIES 
+
