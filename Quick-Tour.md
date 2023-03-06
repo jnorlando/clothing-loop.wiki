@@ -94,7 +94,6 @@ roughly be, the ascending order, in a visualization.
 ### CORE COMPETENCIES 
 
 
-* [REACT](https://golangdocs.com/)
-* [JAVASCRIPT](https://www.sqltutorial.org/)
-* [AXIOS](https://gorm.io/)
-
+* [REACT](https://reactjs.org/docs/getting-started.html)
+* [JAVASCRIPT](https://developer.mozilla.org/en-US/docs/Web/javascript)
+* [AXIOS](https://axios-http.com/docs/api_intro)
