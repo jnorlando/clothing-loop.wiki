@@ -6,7 +6,7 @@ roughly be, the ascending order, in a visualization.
 </p>
 
 
-###  **BACKEND**
+##  **BACKEND**
 <details>
 <summary><b>clothing-loop/server/internal/</b></summary>
 <br>
@@ -14,10 +14,10 @@ roughly be, the ascending order, in a visualization.
 <summary><b>models/<b></summary>
 
 <p>
-  <i>Files within the models folder, generally, correspond to tables in the SQL database. <br>
-  For instance, models/user.go corresponds to the user table.</i>
+  <i>Files within the models folder, generally, correspond to tables in the SQL database.</i> <br>
+  <i> For instance, models/user.go corresponds to the user table.</i><br>
+  [[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/user_models_example.png|alt=users.go in /models]]
   <br>
-  ![An example of a file in /models](https://raw.githubusercontent.com/jnorlando/clothing-loop/documentation/documentation/images/user_models_example.png)
   <i>Modifying the User struct will affect the columns of the user table in the database</i>.
 </p>
 
@@ -27,15 +27,27 @@ roughly be, the ascending order, in a visualization.
 <summary>
 <b>controllers/<b>
 </summary>
+ <p>
+  <i>The controllers folder contains files for your api call functions. <br>
+  A majority directly relate back to a model.</i> <br>
+  [[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/user_controllers_example.png|alt=controllers/user.go]]
+ </p>
 </details>
 
 <details>
 <summary><b>server.go<b></summary>
+ <p>
+  <i>Server.go contains api routes which are used on the frontend</i> <br>
+  [[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/user_purge_server_go_example.png|alt=server.go]]
+
+ </p>
 </details>
 
 </details>
 
-### **FRONTEND**
+### CORE COMPETENCIES
+
+## **FRONTEND**
 <details>
 <summary><b>clothing-loop/frontend/src/</b></summary>
 <br>
