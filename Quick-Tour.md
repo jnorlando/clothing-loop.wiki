@@ -1,8 +1,14 @@
 # QUICK TOUR
-<p>The enumerated folders and files are those you're most likely to be working with. 
-<br>And thus, it's a good idea to look at the files in each folder pertaining<br> 
-to the issue you have elected to work on. They are listed in what would <br> 
-roughly be, the ascending order, in a visualization. 
+<p>
+ Before beginning work on an a ticket, it is usually a good idea <br>
+ to nose around in the files pertaining to the task at hand. <br>
+ The purpose of this quick tour is to streamline the process. 
+</p>
+<p>
+ The listed files and folders are those you are most likely to visit, <br>
+ while working on a given task. They are ordered roughly in ascending order. <br>
+ Beneath the file trees are the core competencies needed to understand and <br>
+ make meaningful contributions to the files.
 </p>
 
 
