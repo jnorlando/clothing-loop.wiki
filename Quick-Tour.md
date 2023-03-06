@@ -112,6 +112,6 @@
  while working on a ticket. You should make use of <br>
  an IDE's built in search utilities to look up the origin <br>
  of a particular instance you are inspecting. For example, <br>
- visual studios go to definition function is quite useful.
+ visual studio's go to definition function is quite useful.
 </p>
 
