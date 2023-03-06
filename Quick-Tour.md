@@ -17,7 +17,7 @@ roughly be, the ascending order, in a visualization.
   <i>Files within the models folder, generally, correspond to tables in the SQL database. <br>
   For instance, models/user.go corresponds to the user table.</i>
   <br>
-  
+  ![An example of a file in /models](https://raw.githubusercontent.com/jnorlando/clothing-loop/documentation/documentation/images/user_models_example.png)
   <i>Modifying the User struct will affect the columns of the user table in the database</i>.
 </p>
 
