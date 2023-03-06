@@ -78,12 +78,16 @@ roughly be, the ascending order, in a visualization.
 <details>
 <summary><b>pages/</b></summary>
 <p><i>The webpages themselves.</i><p>
+<br>
+[[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/admindash.png|alt=pages/admindashboard]]
+<br>
 </details>
 
 <details>
 <summary><b>providers/</b></summary>
 <p><i>providers/ files are more varied, but have a similar function as components/ files. <br>
    Toast provides the pop up u.i functionality.</i></p>
+   [[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/toast.png|alt=providers/toast]]
 </details>
 
 <br>
