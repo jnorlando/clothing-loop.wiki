@@ -78,7 +78,6 @@ roughly be, the ascending order, in a visualization.
 <details>
 <summary><b>pages/</b></summary>
 <p><i>The webpages themselves.</i><p>
-<br>
 [[https://github.com/jnorlando/clothing-loop/blob/documentation/documentation/images/admindash.png|alt=pages/admindashboard]]
 <br>
 </details>
