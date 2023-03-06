@@ -107,7 +107,7 @@
 ## DIGGING DEEPER
 
 <p>
- Though, a general list, it is far from complete. <br>
+ Though a general list, it is far from complete. <br>
  You will often encounter unique elements, scripts, etc... <br>
  while working on a ticket. You should make use of <br>
  an IDE's built in search utilities to look up the origin <br>
