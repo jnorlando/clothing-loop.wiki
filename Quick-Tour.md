@@ -8,7 +8,7 @@ roughly be, the ascending order, in a visualization.
 
 ##  **BACKEND**
 <details>
-<summary><b>clothing-loop/server/internal/</b></summary>
+<summary><b>## clothing-loop/server/internal/</b></summary>
 <br>
 <details>
 <summary><b>models/<b></summary>
